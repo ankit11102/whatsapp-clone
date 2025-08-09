@@ -1,0 +1,12 @@
+{
+  "messages": [
+    {
+      "id": "msg-1001",
+      "from": "919999111111",
+      "text": {
+        "body": "Hello from sample payload 1"
+      },
+      "timestamp": 0
+    }
+  ]
+}
